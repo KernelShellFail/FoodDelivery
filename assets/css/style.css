@@ -1,0 +1,4 @@
+/* Custom styles to override or extend Tailwind */
+body {
+    background-color: #f9fafb;
+}
